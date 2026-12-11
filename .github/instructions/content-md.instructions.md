@@ -37,7 +37,7 @@ description: A brief description of your blog post that appears in meta tags and
 - **author**: Author name (default: "Michael Kokonowskyj")
 - **pubDatetime**: Publication date and time in ISO 8601 format (YYYY-MM-DDTHH:MM:SSZ)
 - **title**: The blog post title (used in SEO and navigation)
-- **featured**: Boolean indicating if post should be featured on homepage
+- **featured**: Always set to `true` for new posts (shown on the homepage)
 - **draft**: Boolean indicating if post is a draft (won't be published if true)
 - **tags**: Array of tags for categorization and filtering
 - **description**: Brief description for SEO meta tags and post previews
@@ -112,7 +112,7 @@ Reuse the spelling and casing of relevant tags from existing posts. Choose a sma
 author: Michael Kokonowskyj
 pubDatetime: 2024-01-20T14:23:00Z
 title: How to Create Amazing React Components
-featured: false
+featured: true
 draft: false
 tags:
   - react

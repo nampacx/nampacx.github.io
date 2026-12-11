@@ -36,7 +36,7 @@ Pushing to `main` deploys via `.github/workflows/deploy-to-gh-pages.yml`.
 Follow `.github/instructions/content-md.instructions.md` for voice, structure and frontmatter, and `.github/skills/blog-creation/SKILL.md` for the workflow. Key rules:
 
 - Posts live only in `src/data/blog/` as kebab-case `.md` files. The filename is the URL slug.
-- Frontmatter is validated by `src/content.config.ts`. Required: `title`, `description`, `pubDatetime`. `author` defaults to the site author. Optional: `featured`, `draft`, `tags`, `ogImage`, `modDatetime`, `canonicalURL`.
+- Frontmatter is validated by `src/content.config.ts`. Required: `title`, `description`, `pubDatetime`. `author` defaults to the site author. Optional: `featured`, `draft`, `tags`, `ogImage`, `modDatetime`, `canonicalURL`. New posts must always set `featured: true`.
 - Images go under `src/assets/images/<folder>/` and are referenced relatively, for example `../../assets/images/<folder>/<image>.png`, with descriptive alt text. Do not leave unused images behind.
 - Start the body with `## TL;DR`. Use `##` for top-level sections, since the layout renders the H1.
 - Reuse the tag spelling and casing of existing posts.
