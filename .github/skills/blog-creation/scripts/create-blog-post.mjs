@@ -72,7 +72,7 @@ async function main() {
     author: "Michael Kokonowskyj",
     pubDatetime,
     title: title.trim(),
-    featured: false,
+    featured: true,
     draft: true,
     tags,
     description:
