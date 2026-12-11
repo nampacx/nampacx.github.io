@@ -1,6 +1,6 @@
 ---
 author: Michael Kokonowskyj
-pubDatetime: 2026-12-11T12:00:00Z
+pubDatetime: 2026-12-11T10:32:00Z
 title: "Trying Microsoft Freehand with GitHub Copilot and Foundry"
 featured: true
 draft: false
